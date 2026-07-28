@@ -29,7 +29,7 @@ local Window = Rayfield:CreateWindow({
 })
 
 -- แท็บที่ 1: หน้าหลัก (ฟาร์มเงิน)
-local TabMain = Window:CreateTab("Main", 4483362458)
+local TabMain = Window:CreateTab("เสกเงิน🤑", 4483362458)
 -- แท็บที่ 2: เสกอาคม
 local TabMagic = Window:CreateTab("เสกอาคม", 4483362458)
 -- แท็บที่ 3: เสกปืน
